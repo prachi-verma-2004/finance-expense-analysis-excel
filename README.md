@@ -63,3 +63,6 @@ The workbook includes transaction data, pivot table analysis, and a dashboard fo
 
 ## Conclusion
 This project demonstrates how Microsoft Excel can be used to organize financial transactions, analyze spending patterns, compare income and expenses, and present financial information through a dashboard.
+
+<img width="1167" height="566" alt="image" src="https://github.com/user-attachments/assets/40c85db8-9542-4d99-a874-dcd30f7d1dc2" />
+
